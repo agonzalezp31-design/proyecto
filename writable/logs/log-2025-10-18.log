@@ -1,0 +1,72 @@
+DEBUG - 2025-10-18 00:58:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 00:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-18 00:59:04 --> Error: Class "CodeIgniter\Entity" not found
+[Method: GET, Route: tasks/show/10]
+in APPPATH/Entities/Task.php on line 5.
+ 1 SYSTEMPATH/Autoloader/Autoloader.php(315): include_once()
+ 2 SYSTEMPATH/Autoloader/Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('/opt/lampp/htdocs/website/app/Entities/Task.php')
+ 3 SYSTEMPATH/Autoloader/Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Entities\\Task')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Entities\\Task')
+ 5 SYSTEMPATH/Database/MySQLi/Result.php(152): is_subclass_of('App\\Entities\\Task', 'CodeIgniter\\Entity\\Entity')
+ 6 SYSTEMPATH/Database/BaseResult.php(157): CodeIgniter\Database\MySQLi\Result->fetchObject('App\\Entities\\Task')
+ 7 SYSTEMPATH/Database/BaseResult.php(112): CodeIgniter\Database\BaseResult->getCustomResultObject('App\\Entities\\Task')
+ 8 SYSTEMPATH/Database/BaseResult.php(395): CodeIgniter\Database\BaseResult->getResult('App\\Entities\\Task')
+ 9 SYSTEMPATH/Model.php(211): CodeIgniter\Database\BaseResult->getFirstRow('App\\Entities\\Task')
+10 SYSTEMPATH/BaseModel.php(611): CodeIgniter\Model->doFind(true, '10')
+11 APPPATH/Controllers/Tasks.php(21): CodeIgniter\BaseModel->find('10')
+12 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Tasks->show('10')
+13 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tasks))
+14 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-18 01:05:56 --> Error: Cannot use object of type App\Entities\Task as array
+[Method: GET, Route: tasks/show/10]
+in APPPATH/Views/tasks/show.php on line 7.
+ 1 SYSTEMPATH/View/View.php(226): include()
+ 2 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('tasks/show', [], true)
+ 4 APPPATH/Controllers/Tasks.php(23): view('tasks/show', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Tasks->show('10')
+ 6 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tasks))
+ 7 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-18 01:08:17 --> ParseError: syntax error, unexpected end of file
+[Method: GET, Route: tasks/show/10]
+in APPPATH/Views/tasks/show.php on line 28.
+ 1 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('tasks/show', [], true)
+ 3 APPPATH/Controllers/Tasks.php(23): view('tasks/show', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Tasks->show('10')
+ 5 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tasks))
+ 6 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-18 01:10:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 01:51:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 01:51:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 01:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 01:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 02:42:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 02:43:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-18 02:44:23 --> TypeError: mysqli_result::fetch_object(): Argument #1 ($class) must be a valid class name, App\Entities\User given
+[Method: POST, Route: login/attempt]
+in SYSTEMPATH/Database/MySQLi/Result.php on line 156.
+ 1 SYSTEMPATH/Database/MySQLi/Result.php(156): mysqli_result->fetch_object('App\\Entities\\User')
+ 2 SYSTEMPATH/Database/BaseResult.php(157): CodeIgniter\Database\MySQLi\Result->fetchObject('App\\Entities\\User')
+ 3 SYSTEMPATH/Database/BaseResult.php(112): CodeIgniter\Database\BaseResult->getCustomResultObject('App\\Entities\\User')
+ 4 SYSTEMPATH/Database/BaseResult.php(395): CodeIgniter\Database\BaseResult->getResult('App\\Entities\\User')
+ 5 SYSTEMPATH/Model.php(330): CodeIgniter\Database\BaseResult->getFirstRow('App\\Entities\\User')
+ 6 SYSTEMPATH/BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 7 APPPATH/Controllers/Login.php(21): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Login->attempt()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-18 02:44:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-18 02:56:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

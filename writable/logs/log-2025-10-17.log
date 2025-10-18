@@ -1,0 +1,59 @@
+CRITICAL - 2025-10-17 03:04:37 --> Error: Undefined constant "CodeIgniter\Database\MySQLi\MYSQLI_STORE_RESULT"
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/Database/Database.php on line 143.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->initDriver()
+ 2 SYSTEMPATH/Database/Config.php(82): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Common.php(361): CodeIgniter\Database\Config::connect()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(145): db_connect()
+ 5 SYSTEMPATH/Config/Services.php(421): CodeIgniter\Database\MigrationRunner->__construct()
+ 6 SYSTEMPATH/Config/BaseService.php(312): CodeIgniter\Config\Services::migrations()
+ 7 SYSTEMPATH/Config/BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic()
+ 8 SYSTEMPATH/Config/Services.php(416): CodeIgniter\Config\BaseService::getSharedInstance()
+ 9 SYSTEMPATH/Config/BaseService.php(321): CodeIgniter\Config\Services::migrations()
+10 SYSTEMPATH/Config/BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic()
+11 SYSTEMPATH/Common.php(995): CodeIgniter\Config\BaseService::get()
+12 SYSTEMPATH/Commands/Database/Migrate.php(70): service()
+13 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+14 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+15 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+16 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand()
+17 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+ERROR - 2025-10-17 03:29:08 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'taskapp' in /opt/lampp/htdocs/website/system/Database/MySQLi/Connection.php:202
+Stack trace:
+#0 /opt/lampp/htdocs/website/system/Database/MySQLi/Connection.php(202): mysqli->real_connect()
+#1 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#4 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 /opt/lampp/htdocs/website/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /opt/lampp/htdocs/website/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /opt/lampp/htdocs/website/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#8 /opt/lampp/htdocs/website/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#9 /opt/lampp/htdocs/website/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#10 /opt/lampp/htdocs/website/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 /opt/lampp/htdocs/website/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#12 /opt/lampp/htdocs/website/spark(87): CodeIgniter\Boot::bootSpark()
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'taskapp' in /opt/lampp/htdocs/website/system/Database/MySQLi/Connection.php:246
+Stack trace:
+#0 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query()
+#3 /opt/lampp/htdocs/website/system/Database/BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 /opt/lampp/htdocs/website/system/Database/MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /opt/lampp/htdocs/website/system/Database/MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /opt/lampp/htdocs/website/system/Commands/Database/Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest()
+#7 /opt/lampp/htdocs/website/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run()
+#8 /opt/lampp/htdocs/website/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run()
+#9 /opt/lampp/htdocs/website/system/Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 /opt/lampp/htdocs/website/system/Boot.php(133): CodeIgniter\Boot::runCommand()
+#11 /opt/lampp/htdocs/website/spark(87): CodeIgniter\Boot::bootSpark()
+#12 {main}
+CRITICAL - 2025-10-17 08:21:44 --> ParseError: syntax error, unexpected token "if"
+[Method: CLI, Route: cache:clear]
+in APPPATH/Config/Routes.php on line 25.
+ 1 SYSTEMPATH/CLI/Console.php(41): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH/Boot.php(388): CodeIgniter\CLI\Console->run()
+ 3 SYSTEMPATH/Boot.php(133): CodeIgniter\Boot::runCommand()
+ 4 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
